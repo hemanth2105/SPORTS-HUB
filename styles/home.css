@@ -1,0 +1,44 @@
+.body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color:  rgb(255, 193, 204);
+}
+
+.sports-section {
+    text-align: center;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr 1fr;
+    column-gap: 16px;
+    row-gap: 40px;
+}
+
+.cricket-image, .football-image, .hockey-image, .badminton-image, .chess-image,.carrom-image,.kabaddi-image,.kho-kho-image,.volleyball-image {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(210, 4, 45, );
+    transition: transform 0.3s, box-shadow 0.3s;
+    
+}
+.cricket-image:hover, .football-image:hover, .hockey-image:hover, .badminton-image:hover, .chess-image:hover,.carrom-image:hover,.kabaddi-image:hover,.kho-kho-image:hover,.volleyball-image:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 16px rgba(210, 4, 45, 0.3);
+}
+
+.p{
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(210, 4, 45);
+    margin-top: 8px;
+}
+.p:hover{
+    color: rgb(210,4,45);
+    transform: scale(1.1);
+}   
+
+/* .sports-section  {
+    transition: scale(1.1);
+}    */
